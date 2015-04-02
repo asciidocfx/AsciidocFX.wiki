@@ -1,0 +1,27 @@
+[width="100%",options="header",cols="1a,1a,3a"]
+|====================
+| Attribute | Subattribute | Details
+3+| file~(mandatory)~
+.21+| opt~(optional)~ | type | pie,area,bar,line,stacked,stacked-bar,stacked-area,scatter,bubble  
+| title | Sets chart title 
+| title-side | **Chart title position**: left,right,top,bottom 
+| title-color | **Chart title color**: any color 
+| title-size | **Chart title size**: any number+(em,px,..) 
+| legend |  **Chart legend position**: left,right,top,bottom and none
+| clockwise~(pie{nbsp}only)~ |  **Sets clockwise**: true,false
+| labels-visible~(pie{nbsp}only)~ | **Show/hide labels**: true,false 
+| line-length~(pie{nbsp}only)~ |  **Sets line length**: any number
+| start-angle~(pie{nbsp}only)~ |  **Sets start angle**: any number
+| x-label |  Sets label in x
+| y-label |  Sets label in y
+| x-label-rotation | **Rotates x label**: any number 
+| y-label-rotation | **Rotates y label**: any number 
+| show-labels |  **Show/hides labels**: true,false
+| show-x-label |  **Show/hide x label**: true,false
+| show-y-label |  **Show/hide y label**: true,false
+| label-gap |  **Space between chart and labels**: any number 
+| x-label-gap |  **Space between chart and x label**: any number 
+| y-label-gap |  **Space between chart and y label**: any number 
+| x-side |  Side of x label: left,right
+| y-side |  Side of y label: top,bottom
+|====================
