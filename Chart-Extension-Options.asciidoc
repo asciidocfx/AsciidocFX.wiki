@@ -1,4 +1,4 @@
-[width="100%",options="header",cols="1a,1a,3a"]
+[width="100%",options="header",cols="1a,2a,3a"]
 |====================
 | Attribute | Subattribute | Details
 3+| file~(mandatory)~
