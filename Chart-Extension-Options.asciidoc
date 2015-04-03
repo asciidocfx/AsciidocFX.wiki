@@ -2,7 +2,7 @@
 |====================
 | Attribute | Subattribute | Details
 3+| file~(mandatory)~
-.21+| opt~(optional)~ | type | pie,area,bar,line,stacked,stacked-bar,stacked-area,scatter,bubble  
+.22+| opt~(optional)~ | type | pie,area,bar,line,stacked,stacked-bar,stacked-area,scatter,bubble  
 | title | Sets chart title 
 | title-side | **Chart title position**: left,right,top,bottom 
 | title-color | **Chart title color**: any color 
@@ -22,6 +22,6 @@
 | label-gap |  **Space between chart and labels**: any number 
 | x-label-gap |  **Space between chart and x label**: any number 
 | y-label-gap |  **Space between chart and y label**: any number 
-| x-side |  Side of x label: left,right
-| y-side |  Side of y label: top,bottom
+| x-side |  Side of y label: top,bottom
+| y-side |  Side of x label: left,right
 |====================
