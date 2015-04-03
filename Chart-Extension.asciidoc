@@ -5,7 +5,7 @@ JavaFX has 9 kind of Chart component and AsciidocFX supports all of them. To see
 === Pie Chart
 
 ----
-[chart,file="secim-2014-pie.png",opt="type=pie,title=2014 YEREL SEÇİM SONUÇLARI"]
+[chart,pie,file="secim-2014-pie.png",opt="title=2014 YEREL SEÇİM SONUÇLARI"]
 --
 AKP,  45.6, orange
 CHP,  27.8,red
@@ -20,7 +20,7 @@ image::images/secim-2014-pie.png[]
 === Line Chart
 
 ----
-[chart,file="secim-2014-line.png",opt="type=line,title=2014 YEREL SEÇİM SONUÇLARI"]
+[chart,line,file="secim-2014-line.png",opt="title=2014 YEREL SEÇİM SONUÇLARI"]
 --
 //April
 1,  4
@@ -43,7 +43,7 @@ image::images/secim-2014-line.png[]
 === Area Chart
 
 ----
-[chart,file="area-chart.png",opt="type=area"]
+[chart,area,file="area-chart.png"]
 --
 //April
 1,  4
@@ -66,7 +66,7 @@ image::images/area-chart.png[]
 === Bar Chart
 
 ----
-[chart,file="bar-chart.png",opt="type=bar"]
+[chart,bar,file="bar-chart.png"]
 --
 //April
 1,  4
@@ -89,7 +89,7 @@ image::images/bar-chart.png[]
 === Scatter Chart
 
 ----
-[chart,file="scatter-chart.png",opt="type=scatter"]
+[chart,scatter,file="scatter-chart.png"]
 --
 //April
 1,  4
@@ -112,7 +112,7 @@ image::images/scatter-chart.png[]
 === Bubble Chart
 
 ----
-[chart,file="bubble-chart.png",opt="type=bubble"]
+[chart,bubble,file="bubble-chart.png"]
 --
 //April
 1,  4
@@ -135,7 +135,7 @@ image::images/bubble-chart.png[]
 === Stacked Area Chart
 
 ----
-[chart,file="stacked-area-chart.png",opt="type=stacked-area"]
+[chart,"stacked-area",file="stacked-area-chart.png"]
 --
 //April
 1,  4
@@ -158,7 +158,7 @@ image::images/stacked-area-chart.png[]
 === Stacked Bar Chart
 
 ----
-[chart,file="stacked-bar-chart.png",opt="type=stacked-bar"]
+[chart,"stacked-bar",file="stacked-bar-chart.png"]
 --
 //April
 1,  4
