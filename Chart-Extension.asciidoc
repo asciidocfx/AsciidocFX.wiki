@@ -180,3 +180,18 @@ image::images/stacked-area-chart.png[]
 
 image::images/stacked-bar-chart.png[]
 
+=== Using External CSV data
+
+If you don't want to use data inside block, we have block macros to reference data in external CSV file.
+
+----
+chart::pie[data-uri=pie.csv]
+chart::bar[data-uri=bar.csv]
+chart::line[data-uri=line.csv]
+chart::area[data-uri=area.csv]
+chart::bubble[data-uri=bubble.csv]
+chart::scatter[data-uri=scatter.csv]
+chart::stacked-area[data-uri=stacked-area.csv]
+chart::stacked-bar[data-uri=stacked-bar.csv]
+----
+
