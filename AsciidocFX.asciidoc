@@ -11,4 +11,6 @@ Welcome to the AsciidocFX wiki!
 
 * now type: sh ./AsciidocFX 
 
+Success!!!
+
                    
