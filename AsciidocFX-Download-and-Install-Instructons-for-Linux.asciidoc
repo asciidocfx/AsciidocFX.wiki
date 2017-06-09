@@ -4,7 +4,9 @@ Welcome to the AsciidocFX wiki!
 
 * Download the "AsciidocFX_Linux.tar.gz" file here: https://github.com/asciidocfx/AsciidocFX#install-on-linux
                                          
-- Locate the AsciidocFX Download File by Scrolling down the page to a table chart that says, "Table 1. Supported Operating Systems and Builds") + (Now find the AsciidoxFX_Linux.tar.gz - not the one that says NO JRE)
+- Locate the AsciidocFX Download File by Scrolling down the page to a table chart that says, "Table 1. Supported Operating Systems and Builds") + (Now find the AsciidocFX_Linux.tar.gz - not the one that says NO JRE -)
+
+    Or Control+F and type Linux.tar should push you to the *AsciiddocFX_Linux.tar.gz*
 
 * Extract your tar file and cd into the main folder of AsciidocFX from terminal.
                                                               (remember to capitalize first letter  A and FX)
